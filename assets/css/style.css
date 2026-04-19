@@ -1,0 +1,1379 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Jim+Nightshade&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --jim-nightfont: "Jim Nightshade", cursive;
+  --poppins-font: "Poppins", sans-serif;
+  --roboto-font: "Roboto", sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  overflow-x: hidden;
+}
+.main {
+  max-width: 100vw;
+  height: auto;
+  background-color: #fff;
+}
+nav {
+  max-width: 100vw;
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 10vw;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  background-color: #fff;
+}
+nav .logo a {
+  text-decoration: none;
+  font-size: 24px;
+  color: #000;
+}
+.logo {
+  display: flex;
+}
+nav .logo a i {
+  font-size: 32px;
+}
+nav .logo a span {
+  font-family: var(--jim-nightfont);
+  /* font-weight: bold; */
+  font-size: 32px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 0 3rem;
+  margin-left: 27rem;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #000;
+  font-family: var(--roboto-font);
+  position: relative;
+  transition: all 0.2s ease;
+}
+nav ul li a::before {
+  content: "";
+  position: absolute;
+  top: 30px;
+  bottom: 0;
+  background-color: orangered;
+  height: 2.4px;
+  width: 100%;
+  opacity: 0;
+  transition: all 0.5s ease-in-out;
+}
+nav ul li a:hover {
+  color: #c24914;
+}
+nav ul li a:hover::before {
+  width: 60px;
+  opacity: 1;
+}
+.btn {
+  text-decoration: none;
+  padding: 10px 30px;
+  border-radius: 5px;
+  background-color: #c24914;
+  color: white;
+  font-family: var(--roboto-font);
+  transition: all 0.3s ease;
+  margin-left: 10px;
+}
+.btn:hover {
+  background-color: #9b380d;
+}
+
+/* start of the herosection */
+.hero-section {
+  max-width: 100vw;
+  height: 80vh;
+  /* border: 1px solid #000; */
+  align-content: center;
+  margin: 10vh auto;
+}
+.hero-row {
+  max-width: 80vw;
+  height: auto;
+  /* border: 1px solid #000; */
+  margin: 0 auto;
+  display: flex;
+  flex-flow: wrap row;
+  align-items: center;
+}
+.hero-child,
+.second-hero-child {
+  flex: 1 1 30vw;
+  /* border: 1px solid #000; */
+  height: 80vh;
+  padding-top: 5rem;
+}
+.second-hero-child img {
+  max-width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.second-hero-child {
+  text-align: center;
+}
+:is(.hero-child) h1 {
+  font-size: 2.5rem;
+  font-family: var(--poppins-font);
+  padding-inline-end: 13rem;
+  padding-top: 5rem;
+  padding-bottom: 1rem;
+}
+:is(.hero-child) p {
+  font-family: var(--poppins-font);
+  margin-bottom: 2rem;
+}
+:is(.hero-child) a {
+  text-decoration: none;
+  background-color: #682c0e;
+  color: white;
+  transition: all 0.3s ease;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin-bottom: 3rem;
+  font-family: var(--roboto-font);
+}
+:is(.hero-child) a:hover {
+  background-color: #57240b;
+  color: white;
+}
+/* end of the hero section */
+.online-ler {
+  max-width: 100vw;
+  height: 80vh;
+  align-content: center;
+  /* border: 1px solid #000; */
+  margin: 20vh auto;
+}
+.online-row {
+  max-width: 80vw;
+  height: 80vh;
+  /* border: 1px solid #000; */
+  margin: 0 auto;
+  display: flex;
+  flex-flow: wrap row;
+  align-items: center;
+}
+.online-child {
+  flex: 1 1 50%;
+  /* border: 1px solid #000; */
+}
+.online-child img {
+  max-width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 5px;
+}
+.online-child ul {
+  padding: 10px 30px;
+  line-height: 30px;
+}
+.online-child h1 {
+  font-family: var(--poppins-font);
+}
+.online-child ul li {
+  font-family: var(--roboto-font);
+}
+/* start of the online center */
+
+/* start of the account section */
+.account {
+  max-width: 100vw;
+  height: 80vh;
+  /* border: 1px solid #000; */
+  align-content: center;
+  margin: 8vh auto;
+}
+.account-row {
+  max-width: 80vw;
+  height: 80vh;
+  /* border: 1px solid #000; */
+  margin: 0 auto;
+  display: flex;
+  flex-flow: wrap row;
+}
+.account-child {
+  flex: 1 1 450px;
+  /* border: 1px solid #000; */
+  align-content: center;
+}
+.account-child h1 {
+  font-family: var(--poppins-font);
+  font-size: 2.8rem;
+}
+
+.account-child img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 5px;
+}
+/* end of the account section */
+/* start of the register section */
+.register-form {
+  max-width: 100vw;
+  height: 30vh;
+  margin: 10vh 0;
+  /* border: 1px solid #000; */
+  align-content: center;
+}
+.register-row {
+  max-width: 80vw;
+  height: 30vh;
+  margin: 0 auto;
+  /* border: 1px solid #000; */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  justify-content: center;
+  align-items: center;
+  gap: 0 1rem;
+  background-color: #f9e0ae;
+  padding: 0 0 0 30px;
+}
+
+.register-col {
+  flex: 1 1 50%;
+  /* border: 1px solid #000; */
+  height: 60px;
+}
+.register-col input {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  border: none;
+}
+.last {
+  margin-top: 0;
+  position: relative;
+  /* border: 1px solid #000; */
+}
+.register-col a {
+  text-align: center;
+  position: absolute;
+  padding: 20px 120px;
+  background-color: #9b380d;
+  color: white;
+  border: none;
+  text-decoration: none;
+  font-family: var(--roboto-font);
+}
+/* end of the register section */
+/* start of the community section */
+.community {
+  max-width: 100vw;
+  height: 100vh;
+  /* border: 1px solid #000; */
+  margin: 20vh auto;
+}
+
+.community-row {
+  max-width: 80vw;
+  height: 100vh;
+  margin: 0 auto;
+  display: flex;
+  flex-flow: wrap row;
+  /* border: 1px solid #000; */
+}
+.community-col-1,
+.community-col-2 {
+  flex: 1 1 400px;
+  /* border: 1px solid #000; */
+}
+
+.community-col-1 {
+  display: flex;
+  flex-direction: column;
+}
+.community-child1,
+.community-child2 {
+  flex: 1 1 50%;
+  /* border: 1px solid #000; */
+}
+
+.community-col-2 {
+  display: flex;
+  flex-direction: column;
+}
+.community-child-second-1,
+.community-child-second-2 {
+  flex: 1 1 50%;
+  /* border: 1px solid #000; */
+}
+.community-child2 {
+  position: relative;
+}
+.cum-girl {
+  width: 80px;
+  position: absolute;
+  top: 180px;
+  left: 340px;
+  z-index: 99;
+  object-fit: contain;
+}
+.community-child-second-2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  margin-right: 300px;
+}
+.community-child1 {
+  text-align: center;
+  font-family: var(--poppins-font);
+}
+.community-child-second-1 {
+  position: relative;
+}
+.cum-img {
+  width: 100%;
+  height: auto;
+  position: absolute;
+  top: 250px;
+  right: 180px;
+  /* z-index: -1; */
+}
+.community-child1 h1 {
+  padding-bottom: 20px;
+  padding-top: 30px;
+}
+.community-child1 p {
+  margin-top: 20px;
+  margin-bottom: 50px;
+  padding-inline: 50px;
+}
+.community-child1 a {
+  text-decoration: none;
+  padding: 10px 30px;
+  background-color: #fc8621;
+  color: white;
+  border-radius: 5px;
+}
+.community-child-second-1 {
+  position: relative;
+}
+.black-per {
+  width: 80px;
+  position: absolute;
+  top: 200px;
+  left: 300px;
+  z-index: 99;
+  object-fit: contain;
+}
+.smile {
+  width: 80px;
+  position: absolute;
+  top: 0;
+  left: 100px;
+  width: 80px;
+  object-fit: contain;
+}
+.black-hair {
+  width: 80px;
+  position: absolute;
+  top: 30px;
+  left: 0;
+  object-fit: contain;
+}
+input:focus {
+  outline: 1px solid #c24914;
+}
+::placeholder {
+  color: #c24914;
+}
+/* end of the community section */
+
+/* start of the footer section */
+.footer {
+  max-width: 100vw;
+  height: 70vh;
+  /* border: 1px solid #000; */
+  margin: 10vh 0 0 0;
+  background-color: #f9e0ae;
+}
+.footer-row {
+  max-width: 80vw;
+  height: 100%;
+  /* border: 1px solid #000; */
+  margin: 0 auto;
+  display: flex;
+  flex-flow: wrap row;
+  justify-content: space-evenly;
+  /* align-items: center; */
+  padding-top: 150px;
+}
+
+.footer-col {
+  flex: 1 1 25%;
+  /* border: 1px solid #000; */
+}
+.graduation-logo {
+  padding-top: 44px;
+  text-align: center;
+}
+.graduation-logo-a {
+  text-decoration: none;
+  color: #000;
+  font-family: var(--jim-nightfont);
+  font-size: 2.5rem;
+}
+.follow {
+  padding-left: 2vw;
+}
+.follow h4 {
+  margin-bottom: 1rem;
+}
+
+.footer-col:nth-child(4) ul {
+  list-style: none;
+}
+.footer-col:nth-child(4) a {
+  font-family: var(--roboto-font);
+  color: #000;
+  text-decoration: none;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+.footer-col:nth-child(4) a:hover {
+  color: #fc8621;
+}
+
+.social-icons {
+  display: flex;
+  gap: 0 1rem;
+  margin-top: 33px;
+}
+.social-icons i {
+  width: 40px;
+  height: 40px;
+  background-color: #f9e0ae;
+  text-align: center;
+  border-radius: 50%;
+  padding-top: 10px;
+  font-size: 1.1.3rem;
+  transition: all 0.3s ease;
+}
+.social-icons i:hover {
+  background-color: #fa9779;
+  color: white;
+  cursor: pointer;
+}
+.footer-col h4 {
+  font-family: var(--roboto-font);
+  font-weight: bold;
+}
+.footer-col ul li {
+  line-height: 2rem;
+}
+.footer-col:nth-child(3) ul {
+  list-style: none;
+}
+.footer-col:nth-child(3) ul li a {
+  text-decoration: none;
+  font-family: var(--roboto-font);
+  color: black;
+  transition: 0.2s ease;
+}
+.footer-col:nth-child(3) ul li a:hover {
+  color: #c24914;
+}
+.last-copy-right p {
+  font-size: 1rem;
+  font-family: var(--roboto-font);
+}
+#click:checked ~ ul {
+  left: 0%;
+}
+input[type="checkbox"] {
+  display: none;
+}
+.ri-menu-fill {
+  display: none;
+}
+/* end of the footer section */
+/* end of the online center */
+
+/* start responsive */
+/* end of the responsive */
+@media (min-width: 320px) and (max-width: 375px) {
+  nav ul {
+    top: 80px !important;
+    z-index: 2 !important;
+  }
+  .cum-girl {
+    margin-right: 200px !important;
+    margin-left: -80px !important;
+  }
+  .black-per {
+    margin-right: 200px !important;
+    margin-left: -100px !important;
+  }
+  .black-hair {
+    margin-top: -20px;
+  }
+  .black-hair,
+  .cum-girl,
+  .black-per,
+  .smile {
+    width: 70px !important;
+    z-index: 1 !important;
+  }
+}
+@media (min-width: 376px) and (max-width: 480px) {
+  .register-form {
+    max-width: 100vw;
+    height: auto;
+  }
+  .register-row {
+    max-width: 100vw !important;
+    height: auto !important;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)) !important;
+  }
+  /* .register-col input {
+    display: none;
+  } */
+  .register-col {
+    /* border: 1px solid #000; */
+    overflow: hidden;
+  }
+  .last a {
+    padding-inline: 10vw !important;
+    text-align: center;
+  }
+  .smile {
+    top: 0;
+    left: 20px;
+  }
+  .cum-girl {
+    position: absolute !important;
+    top: 40px !important;
+    /* border: 1px solid #000; */
+    margin-left: -60px;
+  }
+  .black-per {
+    margin-left: -50px;
+  }
+  .community {
+    max-width: 100vw;
+    height: auto;
+  }
+  .community-row {
+    max-width: 100vw;
+    height: auto;
+    height: 100vh;
+    /* border: 1px solid #000; */
+  }
+  .community-child1,
+  .community-child2 {
+    /* border: 1px solid #000; */
+  }
+  .community-child1 h1 {
+    font-size: 24px;
+  }
+  .community-child1 p {
+    font-size: 12px;
+  }
+  .community-child1 a {
+    font-size: 12px;
+  }
+  .smile,
+  .black-hair,
+  .black-per,
+  .cum-girl {
+    width: 50px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    width: 100%;
+    height: 100px;
+    padding-inline: 3vw;
+  }
+  nav ul {
+    position: fixed;
+    top: 100px;
+    left: -100%;
+    flex-direction: column;
+    width: 100vw;
+    height: 80vh;
+    text-align: center;
+    margin-left: 0;
+    background-color: white;
+    z-index: 99;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+  }
+  nav ul li a i {
+    display: none;
+  }
+  .btn {
+    display: none;
+  }
+  nav ul li {
+    line-height: 5rem;
+  }
+  .ri-menu-fill {
+    font-size: 1.3rem;
+    cursor: pointer;
+  }
+  .hero-section {
+    max-width: 100vw;
+    height: auto;
+  }
+  .hero-row {
+    max-width: 100vw;
+    height: auto;
+    flex-direction: column;
+    gap: 1rem 0;
+    align-items: center;
+  }
+  .hero-child,
+  .second-hero-child {
+    /* border: 1px solid #000; */
+    flex: 1 1 100%;
+  }
+  .hero-child h1 {
+    font-size: 24px !important;
+  }
+  .hero-child p {
+    padding-inline: 0;
+    margin-block: 2.5vh;
+    font-size: 12px;
+    line-height: 1.5rem;
+  }
+  .hero-btn {
+    margin: 1rem 0vw;
+    padding: 8px 12px !important;
+    font-size: 12px;
+  }
+
+  .online-ler {
+    max-width: 100vw;
+    height: auto;
+  }
+  .online-row {
+    max-width: 100vw;
+    height: auto;
+    flex-direction: column;
+    gap: 2rem 0;
+  }
+  .online-child {
+    flex: 1 1 100%;
+    padding-inline: 3vw;
+  }
+  .online-child h1 {
+    font-size: 24px;
+  }
+  .online-child ul li {
+    font-size: 12px;
+  }
+  .account {
+    max-width: 100vw;
+    height: auto;
+  }
+  .account-row {
+    max-width: 100vw;
+    height: auto;
+    flex-direction: column;
+    gap: 2rem 0;
+  }
+  .account-child {
+    flex: 1 1 100%;
+    padding-inline: 3vw;
+  }
+  .account-child h1 {
+    font-size: 24px !important;
+    text-align: center;
+  }
+  .register-form {
+    max-width: 100vw;
+    height: auto;
+  }
+  .register-row {
+    max-width: 100vw;
+    height: auto !important;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100%, 1fr)) !important;
+    padding-inline: 3vw;
+    gap: 1.5rem 0 !important;
+  }
+  .register-col {
+    /* border: 1px solid #000; */
+    margin-inline: 3vw;
+  }
+  /* .register-col input {
+    display: none;
+  } */
+  .register-col a {
+    padding-inline: 36vw !important;
+  }
+  .community {
+    max-width: 100vw;
+    height: auto;
+    /* border: 1px solid #000; */
+  }
+  .community-row {
+    max-width: 100vw;
+    height: auto;
+    flex-direction: column;
+    gap: 5rem 0;
+  }
+  .community-child2 {
+    margin-top: 4rem;
+  }
+  .cum-img {
+    top: 100px;
+    left: -80px;
+    right: 50px;
+  }
+  .cum-girl {
+    top: 100px;
+    left: 300px !important;
+  }
+  .footer {
+    max-width: 100vw;
+    height: auto;
+    margin-bottom: 0;
+    padding-bottom: 80px;
+  }
+  .footer-row {
+    width: 100vw;
+    height: auto;
+    flex-direction: column;
+    gap: 2rem 0;
+  }
+
+  .ri-menu-fill {
+    display: block;
+  }
+  .black-per {
+    top: 40px !important;
+    left: 340px !important;
+  }
+  .footer-col,
+  .last-copy-right {
+    padding-inline: 8vw;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    width: 100%;
+    height: 80px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99;
+    background-color: #fff;
+    padding: 3vw;
+  }
+  nav ul {
+    margin-left: 0;
+    flex-direction: column;
+    position: fixed;
+    top: 100px;
+    left: -100%;
+    width: 100%;
+    height: 70vh;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0);
+    z-index: 1;
+    text-align: center;
+    background-color: #fff;
+    transition: all 0.3s ease;
+  }
+  nav ul li {
+    line-height: 5rem;
+  }
+  .btn {
+    display: none;
+  }
+  .ri-menu-fill {
+    display: block;
+  }
+
+  .hero-section {
+    max-width: 100vw;
+    height: auto;
+  }
+  .hero-row {
+    max-width: 100vw;
+    height: auto;
+  }
+  .hero-child,
+  .second-hero-child {
+    flex: 1 1 50%;
+    padding-inline: 3vw;
+  }
+  .hero-child h1 {
+    font-size: 28px;
+    padding: 0;
+    margin-top: 90px;
+  }
+  .online-ler {
+    max-width: 100vw;
+    height: auto;
+  }
+  .online-row {
+    max-width: 100vw;
+    height: auto;
+    padding-inline: 3vw;
+    gap: 20px;
+  }
+  .online-child {
+    flex: 1 1 45%;
+  }
+  .account {
+    max-width: 100vw;
+    height: auto;
+  }
+  .account-row {
+    max-width: 100vw;
+    height: auto;
+    padding-inline: 3vw;
+  }
+  .account-child {
+    flex: 1 1 45%;
+  }
+  .account-child h1 {
+    font-size: 30px;
+  }
+  .register-form {
+    max-width: 100vw;
+    height: auto;
+  }
+  .register-row {
+    max-width: 100vw;
+    height: auto;
+    padding: 3vw;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30%, 1fr));
+  }
+  .register-col {
+    flex: 0 0 200px !important;
+    /* border: 1px solid #000; */
+  }
+  .last {
+    position: relative;
+  }
+  .register-col a {
+    padding: 20px 79px;
+    align-content: center;
+    position: absolute;
+    top: 0;
+  }
+  .community {
+    width: 100vw;
+    height: auto;
+  }
+  .community-col-1,
+  .community-col-2 {
+    /* border: 1px solid #000; */
+    height: auto;
+  }
+  .community-row {
+    max-width: 100vw;
+    height: 100%;
+    padding-inline: 0;
+    /* border: 1px solid #000; */
+  }
+  .cum-girl {
+    width: 80px;
+    top: 40px;
+    left: 500px;
+  }
+  .black-per {
+    top: 30px;
+    left: 550px;
+  }
+  .community-child-second-1 {
+    height: 1000px;
+  }
+  .community-col-1 {
+    height: 70vh;
+  }
+  .community-col-2 {
+    height: 90vh;
+  }
+  .cum-img {
+    top: 0;
+    left: -10%;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+  .black-hair {
+    z-index: 99;
+  }
+  .smile {
+    top: 40px;
+  }
+
+  .footer {
+    max-width: 100vw;
+    height: auto;
+    padding-bottom: 100px;
+    margin-top: 0;
+  }
+  .footer-row {
+    max-width: 100vw;
+    height: auto;
+    gap: 1rem 2rem;
+  }
+  .footer-col {
+    flex: 1 1 45%;
+  }
+  .graduation-logo {
+    text-align: left;
+    padding-inline-start: 1vw;
+  }
+  .last-copy-right {
+    margin-top: 10vh;
+  }
+  .last a {
+    padding: 19px 64px;
+    position: absolute;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 575px) {
+  .hero-section {
+    max-width: 100vw;
+    height: auto;
+  }
+  .hero-row {
+    max-width: 100vw;
+    height: auto;
+  }
+  .hero-child {
+    flex: 1 1 50%;
+  }
+  .hero-child h1 {
+    font-size: 20px;
+  }
+  .hero-child p {
+    font-size: 13px;
+  }
+  .hero-btn {
+    font-size: 13px;
+    padding: 10px 14px !important;
+  }
+  .second-hero-child img {
+    padding-block: 30px;
+    margin-block: 3vh;
+  }
+
+  .online-ler {
+    max-width: 100vw;
+    height: auto;
+  }
+  .online-row {
+    max-width: 100vw;
+    height: auto;
+  }
+  .online-child {
+    flex: 1 1 200px;
+  }
+  .online-child h1 {
+    font-size: 24px;
+  }
+  .online-child ul li {
+    font-size: 12px;
+  }
+  .online-child ul {
+    padding: 10px 18px;
+  }
+  .account-child h1 {
+    font-size: 20px;
+    font-weight: 400;
+  }
+  .register-row {
+    grid-template-columns: repeat(auto-fit, minmax(30%, 1fr));
+  }
+  /* .register-col {
+    border: 1px solid #000;
+  } */
+  .last {
+    overflow: none;
+  }
+  .last a {
+    font-size: 12px;
+    width: 100%;
+    height: 100%;
+  }
+  .register-col input {
+    font-size: 12px;
+  }
+
+  .community-child1 {
+    padding-inline: 3vw;
+  }
+  .community-child1 h1 {
+    padding-inline: 13vw !important;
+  }
+  .smile {
+    z-index: 99;
+  }
+  .black-hair {
+    top: 100px;
+    left: 20px;
+  }
+  .cum-girl {
+    left: 400px;
+  }
+  .black-per {
+    top: 130px;
+    left: 450px;
+  }
+}
+@media (min-width: 575px) and (max-width: 680px) {
+  nav {
+    max-width: 100vw;
+  }
+  .hero-section h1 {
+    font-size: 24px;
+  }
+  .hero-child {
+    padding: 15vh 0 0 3vw;
+  }
+  .hero-section p {
+    font-size: 18px;
+  }
+  .online-ler h1 {
+    font-size: 24px;
+  }
+  .account-child h1 {
+    font-size: 24px;
+  }
+}
+@media (min-width: 768px) and (max-width: 895px) {
+  nav {
+    max-width: 100vw;
+    height: 100px;
+    padding-inline: 3vw;
+  }
+  nav ul {
+    margin-left: 0;
+  }
+  nav ul li a {
+    font-size: 13px;
+  }
+  .btn {
+    margin: 0 12vw 0 0;
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .hero-section {
+    width: 100vw;
+    height: auto;
+  }
+  .hero-row {
+    max-width: 100vw;
+    height: auto;
+    padding: 0;
+  }
+  .hero-child {
+    flex: 1 1 50%;
+    padding-inline: 3vw;
+  }
+  .hero-child h1 {
+    font-size: 30px;
+    padding: 90px 0 0 0;
+  }
+  .hero-btn {
+    padding: 9px 14px !important;
+    font-size: 12px;
+  }
+  .online-ler {
+    max-width: 100vw;
+    height: auto;
+  }
+  .online-row {
+    max-width: 100vw;
+    height: auto;
+    gap: 0 1.5rem;
+  }
+  .online-child {
+    flex: 1 1 45%;
+  }
+  .account {
+    max-width: 100vw;
+    height: auto;
+  }
+  .account-row {
+    max-width: 100vw;
+    height: auto;
+    gap: 0 1vw;
+  }
+  .account-child {
+    flex: 1 1 45%;
+    padding-inline: 3vw;
+  }
+  .account-child h1 {
+    font-size: 28px;
+  }
+
+  .register-row {
+    max-width: 100vw;
+    height: 40vh;
+    gap: 1;
+    padding-inline: 5vw;
+    grid-template-columns: repeat(auto-fit, minmax(30%, 1fr)) !important;
+  }
+  .last {
+    overflow: hidden;
+  }
+  .last a {
+    width: 100%;
+    height: 100%;
+    font-size: 18px;
+    padding: 10px 50px;
+    align-content: center;
+  }
+  .smile {
+    top: 6px;
+  }
+
+  .cum-girl {
+    top: 20px;
+    left: 500px;
+  }
+  .black-hair {
+    z-index: 99;
+  }
+  .black-per {
+    top: 50px;
+    left: 500px;
+  }
+  .cum-img {
+    position: absolute;
+    top: 0;
+    left: 30px;
+    padding-inline-end: 200px;
+  }
+  .footer {
+    margin: 30vh 0 0 0 !important;
+    margin-bottom: 0;
+  }
+  .footer-row {
+    max-width: 100vw;
+    height: auto;
+    padding-inline: 1vw;
+    gap: 0;
+  }
+  .footer-col {
+    flex: 1 1 20%;
+  }
+  .footer-col:nth-child(3) a {
+    font-size: 13px;
+  }
+  .footer-col:nth-child(4) a {
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 895px) and (max-width: 1024px) {
+  nav {
+    padding: 0 3vw;
+  }
+  nav ul {
+    margin-left: 20vw;
+  }
+  .btn {
+    margin-right: 5vw;
+    padding: 10px 18px;
+  }
+  .hero-section {
+    max-width: 100vw;
+    height: auto;
+  }
+  .hero-row {
+    max-width: 100vw;
+    height: auto;
+    /* border: 1px solid #000; */
+    padding-inline: 3vw;
+  }
+  .hero-child h1 {
+    padding: 15vh 0 0 0;
+  }
+  .online-ler {
+    max-width: 100vw;
+    height: auto;
+  }
+  .online-row {
+    max-width: 100vw;
+    height: auto;
+    padding-inline: 2vw;
+  }
+  .account {
+    max-width: 100vw;
+    height: auto;
+  }
+  .account-row {
+    max-width: 100vw;
+    height: auto;
+    padding-inline: 6vw;
+  }
+  .account-child {
+    flex: 1 1 45%;
+  }
+  .account-child h1 {
+    font-size: 30px;
+  }
+  .register-form {
+    max-width: 100vw;
+    height: auto;
+  }
+  .register-row {
+    max-width: 100vw;
+    height: 40vh;
+    padding: 0 10vw;
+  }
+  .last {
+    overflow: hidden;
+  }
+
+  .last a {
+    width: 100%;
+    height: 100%;
+    font-size: 18px;
+    padding: 10px 50px;
+    align-content: center;
+    margin-right: 10vw;
+  }
+  input:focus {
+    outline: 1px solid #fc8621;
+  }
+  .smile {
+    top: 50px;
+  }
+  .community-child1 a {
+    z-index: 2;
+  }
+  .cum-girl {
+    top: 38vh;
+    left: 30vw;
+  }
+  .cum-img {
+    position: absolute;
+    z-index: 99;
+    left: 0;
+  }
+  .black-per {
+    top: 100px;
+  }
+
+  .footer {
+    max-width: 100vw;
+    height: auto;
+    margin: 10vh 0 0 0;
+  }
+  .footer-row {
+    width: 100%;
+    gap: 1rem;
+    padding: 10vh 0;
+  }
+  .footer-col {
+    flex: 1 1 20%;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1105px) {
+  nav {
+    width: 100vw;
+    height: 100px;
+    padding-inline: 5vw;
+  }
+  .logo {
+    display: flex;
+    width: 30rem;
+  }
+  nav ul {
+    margin-left: 6rem;
+    gap: 0 1.5rem;
+  }
+  nav ul li {
+    width: 5rem;
+  }
+  .logo a {
+    display: flex;
+  }
+  .btn {
+    margin: 0 0 0 0;
+    padding: 10px 20px;
+    font-size: 1.2vw;
+    width: 150px;
+    text-align: center;
+  }
+  .hero-child h1 {
+    font-size: 24px;
+    padding-block: 20vh 0;
+    padding-inline: 0;
+  }
+  .online-child h1 {
+    font-size: 24px;
+  }
+  .online-row {
+    gap: 1.4rem;
+    max-width: 100vw;
+    height: auto;
+    padding-inline: 3vw;
+  }
+
+  .online-child {
+    flex: 1 1 45%;
+  }
+  .account-child {
+    flex: 1 1 45%;
+  }
+  .account-child h1 {
+    font-size: 32px;
+  }
+  .last a {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+  }
+  .last {
+    overflow: hidden;
+    padding-inline-end: 3vw;
+    margin: 0;
+  }
+  .cum-img {
+    z-index: 1;
+    left: 0;
+  }
+  .community-child1 a {
+    z-index: 99;
+  }
+  .smile {
+    top: 0;
+    left: 0;
+  }
+  .black-hair {
+    top: 50px;
+  }
+  .cum-girl {
+    left: 100px;
+  }
+  .footer-row {
+    max-width: 100vw;
+  }
+  .footer-col {
+    flex: 1 1 25%;
+  }
+}
